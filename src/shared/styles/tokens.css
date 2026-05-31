@@ -1,0 +1,85 @@
+/* Дизайн-токены: единственный источник цветов/отступов/типографики.
+   Приложение тёмное by design — светлой темы нет, но цвета держим здесь. */
+:root {
+  /* Фон и поверхности (глубокий тёмный с холодным фиолетово-синим подтоном) */
+  --bg: #0b0b12;
+  --bg-elevated: #11121d;
+  --surface: #16172595;
+  --surface-solid: #161725;
+  --surface-2: #1d1f30;
+  --border: #2a2c44;
+  --border-strong: #3a3d5c;
+
+  /* Текст */
+  --text: #e9e9f5;
+  --text-muted: #9a9ab8;
+  --text-faint: #6a6a8a;
+
+  /* Акценты — «магическая» подсветка */
+  --accent: #8b6cff; /* фиолет */
+  --accent-2: #4fd6e0; /* бирюза */
+  --accent-soft: #8b6cff33;
+  --glow: 0 0 18px;
+
+  --danger: #ff6b6b;
+  --success: #5fd98a;
+  --warning: #f5c451;
+
+  /* Цвета характеристик (используются в гексагоне и бейджах) */
+  --stat-strength: #ff6b6b;
+  --stat-agility: #5fd98a;
+  --stat-intellect: #5aa6ff;
+  --stat-vitality: #f5a05f;
+  --stat-wisdom: #c08bff;
+  --stat-charisma: #4fd6e0;
+
+  /* Цвета рангов */
+  --rank-e: #8a8aa0;
+  --rank-d: #6fb96f;
+  --rank-c: #5aa6ff;
+  --rank-b: #8b6cff;
+  --rank-a: #f5a05f;
+  --rank-s: #ffd76b;
+
+  /* Радиусы */
+  --radius-sm: 8px;
+  --radius-md: 14px;
+  --radius-lg: 20px;
+  --radius-pill: 999px;
+
+  /* Шкала отступов */
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 12px;
+  --space-4: 16px;
+  --space-5: 24px;
+  --space-6: 32px;
+  --space-7: 48px;
+
+  /* Типографика */
+  --font-sans: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  --fs-xs: 11px;
+  --fs-sm: 13px;
+  --fs-md: 15px;
+  --fs-lg: 18px;
+  --fs-xl: 24px;
+  --fs-2xl: 32px;
+  --fw-regular: 400;
+  --fw-medium: 500;
+  --fw-bold: 700;
+
+  /* Тени и слои */
+  --shadow-card: 0 8px 24px rgba(0, 0, 0, 0.45);
+  --z-nav: 100;
+  --z-toast: 200;
+  --z-modal: 300;
+
+  /* Безопасные зоны (iOS notch / home indicator) */
+  --safe-top: env(safe-area-inset-top);
+  --safe-bottom: env(safe-area-inset-bottom);
+  --safe-left: env(safe-area-inset-left);
+  --safe-right: env(safe-area-inset-right);
+
+  /* Высота нижней навигации (для отступов контента) */
+  --bottom-nav-h: 64px;
+}

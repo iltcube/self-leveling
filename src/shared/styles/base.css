@@ -1,0 +1,92 @@
+@import './tokens.css';
+
+html,
+body {
+  height: 100%;
+  margin: 0;
+  overscroll-behavior: none; /* нет «резинки» pull-to-refresh */
+  -webkit-tap-highlight-color: transparent;
+}
+/* #app тянем по динамическому viewport iOS (dvh), а не по 100% layout-viewport —
+   иначе на iOS под нижней навигацией остаётся пустая полоса фона. */
+#app {
+  min-height: 100dvh;
+}
+
+* {
+  -webkit-touch-callout: none; /* нет контекстного меню по long-press */
+  -webkit-user-select: none;
+  user-select: none;
+  touch-action: manipulation; /* убирает двойной тап-зум */
+  box-sizing: border-box;
+}
+
+/* В полях ввода вернуть выделение текста */
+input,
+textarea {
+  -webkit-user-select: text;
+  user-select: text;
+}
+
+body {
+  font-family: var(--font-sans);
+  font-size: var(--fs-md);
+  color: var(--text);
+  background: var(--bg);
+  /* лёгкий радиальный подсвет сверху для «магической» атмосферы */
+  background-image:
+    radial-gradient(120% 60% at 50% -10%, #1a1530 0%, transparent 55%),
+    radial-gradient(100% 50% at 50% 110%, #0e1a24 0%, transparent 50%);
+  background-attachment: fixed;
+  line-height: 1.45;
+  -webkit-font-smoothing: antialiased;
+}
+
+#app {
+  display: flex;
+  flex-direction: column;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+button {
+  font-family: inherit;
+  cursor: pointer;
+}
+
+input,
+textarea,
+select {
+  font-family: inherit;
+  font-size: var(--fs-md);
+}
+
+h1,
+h2,
+h3,
+h4,
+p {
+  margin: 0;
+}
+
+/* Кастомный скролл — тонкий, в тон теме */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-thumb {
+  background: var(--border-strong);
+  border-radius: var(--radius-pill);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.001ms !important;
+    transition-duration: 0.001ms !important;
+  }
+}
